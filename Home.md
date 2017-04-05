@@ -1,7 +1,5 @@
 # Ransomware Detection Service
 This program detects all present and future ransomware in Windows file shares or local drives.
-### Project Description
-This program detects all present and future ransomware in Windows file shares or local drives.
 
 I made this service to monitor Windows file servers or NAS file shares. For early detection of ransomware you expect the ransomware to encrypt your sample files and you catch it in the act. This entraps ransomware because the sample files that ordinarily would be left alone become encrypted by the ransomware. **I made this program to aide system administrators monitor file servers.** I didn't make this for  average users to monitor individual computers. 
 
@@ -40,8 +38,6 @@ After install launch the system tray application then right click on it.   (You 
 
 ![](https://github.com/prestoncooper/RansomwareDetectionService/blob/master/docs/Documentation_RansomwareDetectionServiceMain.png)
 
-This program detects when/where ransomware has hit Windows file shares or local drives, and can stop the further spread of encrypted files if a script to stop the user's computer or to stop the FileServer filesharing services is specified.  This program doesn't prevent the initial ransomware infection see [http://www.questiondriven.com/2016/03/07/how-to-prevent-ransomware-infections/](http://www.questiondriven.com/2016/03/07/how-to-prevent-ransomware-infections/) for further prevention recommendations.
-
 When staff members get ransomware, you need to respond quickly to get their computer shutdown as soon as possible.  If you respond quickly enough, you can shut down the offending computer before other file shares become encrypted.  Anti-virus programs currently do not detect encrypted files written by ransomware.  Not knowing that a ransomware virus is on your network is a big problem.  The sooner you get the offending computer shutdown and restore your backups of files shares the better.  
 
 File servers do not get the virus, the virus encrypts the files stored on the file server. This makes knowing the damage caused by a ransomware difficult. If you do not notice an encrypted file share, you can lose your opportunity to restore from backup or cause your users to use a much older backup than necessary.  Anti-virus programs are always a few days behind in detecting new viruses.   
@@ -50,28 +46,6 @@ File servers do not get the virus, the virus encrypts the files stored on the fi
 For full documentation see the link below:
 [https://github.com/prestoncooper/RansomwareDetectionService/blob/master/docs/Documentation.md](https://github.com/prestoncooper/RansomwareDetectionService/blob/master/docs/Documentation.md)
 
-
-#### There are additional uses for this software that are not related to ransomware:
-
- * Search for corrupted or encrypted office documents in file shares. (Audit Files tab)
- * File change email notification (Compare tab)
- * File change can execute a script (Compare tab)
- * Get a list of changed files when compared with last backup (Audit Files tab)
- * Get a list of all unknown file extensions in file shares (Audit Files tab)
- * Get a list of all files in the file share (Audit Files tab) 
- * Verify the binary/content of files when compared with a backup of the same files (Compare tab)
-
-These tasks can help with damage control after an infection, or help keep your file shares maintained.
-
-
-### Built With
- * Visual Studio 2010 SP1
- * C#
- 
-### Author
- * Preston Cooper 
- * Author's article regarding this project [http://www.questiondriven.com/2016/02/18/beta-testing-for-ransomware-detection-in-file-share/](http://www.questiondriven.com/2016/02/18/beta-testing-for-ransomware-detection-in-file-share/)
- * Author's Information Technology blog: [http://www.questiondriven.com](http://www.questiondriven.com)
 
 ### Resources
 [http://www.questiondriven.com/2016/03/07/how-to-prevent-ransomware-infections/](http://www.questiondriven.com/2016/03/07/how-to-prevent-ransomware-infections/)
